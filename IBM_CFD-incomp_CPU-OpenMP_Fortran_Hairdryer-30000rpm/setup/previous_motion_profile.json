@@ -1,0 +1,9 @@
+{
+  "start_s": 0.3323661171993031,
+  "initial_angle_rad": -57.044226192007145,
+  "initial_signed_rpm": -2000,
+  "target_signed_rpm": -10000,
+  "duration_s": 0.06,
+  "ramp_end_s": 0.3923661171993031,
+  "direction": "Native negativeX angular velocity; long duct inlet to short end outlet"
+}

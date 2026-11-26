@@ -1,0 +1,107 @@
+{
+  "case": "30,000rpm coarse LES–IBM numerical feasibility",
+  "held_revolutions": 20.00000295491089,
+  "outlet_10000_m_s": 0.22469988777018304,
+  "outlet_30000_m_s": 0.6940872414173209,
+  "flow_10000_Lmin": 8.217408712683035,
+  "flow_30000_Lmin": 25.383183772740967,
+  "outlet_speed_ratio": 3.0889523279478204,
+  "rpm_ratio": 3.0,
+  "outlet_flow_last5_vs_previous5_drift_pct": 0.036854113370453724,
+  "mass_imbalance_pct": 0.0002727229482830745,
+  "recent_max_div_minus_Q": 9.999982308883659e-08,
+  "wall_interpolant_mean_m_s": 4.5825938083631765,
+  "wall_interpolant_max_m_s": 8.425217333093947,
+  "grid_cells": 958464,
+  "SGS": "constant Vreman C=.035",
+  "CFL_target": 0.5,
+  "pressure_RESID1": 1e-07,
+  "sections_10000": {
+    "rpm": 10000,
+    "averaging_revolutions": 5,
+    "physical_interval_s": [
+      0.48241552666127296,
+      0.512415526661273
+    ],
+    "native_fields": 168,
+    "sections": {
+      "rotor_upstream": {
+        "sampled_area_m2": 0.00036096911224856086,
+        "mean_axial_m_s": 0.3764460906608592,
+        "flux_m3_s": 0.00013588541115529162,
+        "static_p_over_rho_m2_s2": -0.08423617329028722,
+        "total_p_over_rho_flux_weighted_m2_s2": -4.6653974577291564e-05,
+        "transverse_rms_m_s": 0.08231726019812344
+      },
+      "rotor_downstream": {
+        "sampled_area_m2": 0.00016401500009784498,
+        "mean_axial_m_s": 0.7130363732802543,
+        "flux_m3_s": 0.00011694866083332797,
+        "static_p_over_rho_m2_s2": 1.2160146837083126,
+        "total_p_over_rho_flux_weighted_m2_s2": 20.231775005604,
+        "transverse_rms_m_s": 2.707007908448576
+      },
+      "near_outlet_interior": {
+        "sampled_area_m2": 0.000318102080907039,
+        "mean_axial_m_s": 0.3270710395955692,
+        "flux_m3_s": 0.00010404197829977913,
+        "static_p_over_rho_m2_s2": 1.0114242983080217,
+        "total_p_over_rho_flux_weighted_m2_s2": 1.1274407048675623,
+        "transverse_rms_m_s": 0.06456770923254906
+      }
+    },
+    "rotor_static_rise_over_rho_m2_s2": 1.3002508569985998,
+    "rotor_total_rise_over_rho_m2_s2": 20.23182165957858,
+    "field_unchanged": true,
+    "area_mask": "fluid pressure centre and two axial faces; radial port selection",
+    "pressure_note": "Kinematic pressure differences; no density assumed. Total pressure uses signed flux weighting, not shaft power."
+  },
+  "sections_30000": {
+    "rpm": 30000,
+    "averaging_revolutions": 5,
+    "physical_interval_s": [
+      0.6924155325710948,
+      0.7024155325710948
+    ],
+    "native_fields": 170,
+    "sections": {
+      "rotor_upstream": {
+        "sampled_area_m2": 0.00036096911224856075,
+        "mean_axial_m_s": 1.1611354954333328,
+        "flux_m3_s": 0.00041913404898686295,
+        "static_p_over_rho_m2_s2": -0.3564812960208846,
+        "total_p_over_rho_flux_weighted_m2_s2": 0.4903151847800746,
+        "transverse_rms_m_s": 0.4156451831918276
+      },
+      "rotor_downstream": {
+        "sampled_area_m2": 0.000164015000097845,
+        "mean_axial_m_s": 2.2108184139791716,
+        "flux_m3_s": 0.00036260738238511135,
+        "static_p_over_rho_m2_s2": 6.974542994722769,
+        "total_p_over_rho_flux_weighted_m2_s2": 175.86114875837143,
+        "transverse_rms_m_s": 8.199019633827382
+      },
+      "near_outlet_interior": {
+        "sampled_area_m2": 0.000318102080907039,
+        "mean_axial_m_s": 1.0113133855996328,
+        "flux_m3_s": 0.00032170089240838597,
+        "static_p_over_rho_m2_s2": 6.898084807835671,
+        "total_p_over_rho_flux_weighted_m2_s2": 7.939064592819457,
+        "transverse_rms_m_s": 0.20267250459583347
+      }
+    },
+    "rotor_static_rise_over_rho_m2_s2": 7.331024290743653,
+    "rotor_total_rise_over_rho_m2_s2": 175.37083357359134,
+    "field_unchanged": true,
+    "area_mask": "fluid pressure centre and two axial faces; radial port selection",
+    "pressure_note": "Kinematic pressure differences; no density assumed. Total pressure uses signed flux weighting, not shaft power."
+  },
+  "limitations": [
+    "Unresolved original70µm tip gap",
+    "Wall-interpolant errors remain",
+    "Intentional local numerical damping at IBM walls",
+    "No force/torque or mesh-independent LES validation",
+    "Pressure and speed ratios are observed coarse-grid comparisons, not validated fan performance"
+  ],
+  "pressure_sampling_note": "Pressure planes sample conservative fluid-only subsets. The downstream rotor-region plane includes adjacent stationary structures. Their sampled fluxes are not full-port mass-balance measurements. Use the separate native outlet monitor for reported flow and mass balance."
+}

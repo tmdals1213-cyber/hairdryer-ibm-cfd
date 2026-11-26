@@ -1,0 +1,12 @@
+이 폴더의 README.md, setup/case.json, docs/CHANGES.md와 source_provenance.json을 먼저 읽으세요.
+30,000rpm의 성긴 격자 안정성 탐색 버전입니다. 팁 간극/벽/힘/정량LES 정확도는 검증되지 않았습니다.
+src 원본을 보존하고 새 build 폴더에서 컴파일 및 motion 검증을 수행하세요.
+private/에는 사용자가 제공하고 사용을 허가한 형상과 재시작 파일만 둡니다. 공개저장소에 올리지 마세요.
+제공한 replay helper는 해당 형상/accepted10krpm checkpoint 전용입니다. 다른STL을 단순 교체하여 실행하면 안 됩니다.
+새 형상은 단위·회전축·회전/고정 분리·연결된 유체 영역·SDF·격자·경계조건·최소간극을 다시 정의하세요.
+mod_rotor_motion의 형상별 상수, scoped ghost 영역 및 압력처리 범위를 새 형상에 맞게 검증하세요.
+고체 내부의 임의 값을 유체 보간 donor로 사용하지 말고 실제 벽값과 가시적인 유체 donor를 사용하세요.
+ghost_donor_index를 사용해야 sparse 참조가 올바릅니다. 속도 제한으로 불안정을 숨기지 마세요.
+기본 ghost 처리는 fine grid에서도 필요하며, 추가보호는 격자 크기 자체가 아니라 stencil 품질로 판단합니다.
+소규모 manufactured/geometry test→bounded restart comparison→여러 회전 안정성→격자의존성 순으로 검증하세요.
+실행 또는RPM상승은 사용자의 지시에 따르며 파일만 읽고 자동장시간계산을 시작하지 마세요.

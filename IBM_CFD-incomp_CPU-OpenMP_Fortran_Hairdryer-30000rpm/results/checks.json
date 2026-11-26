@@ -1,0 +1,38 @@
+{
+  "source_compile": "PASS",
+  "all_sources_compiled": 16,
+  "native_motion": {
+    "status": "PASS",
+    "samples": 2013,
+    "phase_error_rad": 4.547473508864641e-13,
+    "omega_error_rad_s": 1.8189894035458565e-12,
+    "wall_error_m_s": 1.4210854715202004e-14,
+    "fixed_wall_zero": true,
+    "invalid_input_checks": 5,
+    "CFD_launched": false,
+    "private_geometry_used": false
+  },
+  "IBM_kernel_checks": {
+    "status": "PASS",
+    "production_module_sha256": "a4d3eb9c84eefc5ba8b33e0110170ae739d9dd4266fdf64faa34481476063b72",
+    "positive_checks": 30,
+    "unsupported_failstop": true,
+    "unmodified_production_module": true
+  },
+  "private_replay_setup": "PREPARED_NOT_LAUNCHED",
+  "analysis_video": {
+    "status": "PASSED_FULL_DECODE",
+    "frames": 481,
+    "fps": 30,
+    "size": [
+      1920,
+      1080
+    ],
+    "duration_s": 16.033333333333335,
+    "sha256": "8beaa98ea685f01ac4de63589761397d894a9961dd6d9adef63bfa043d4d8cc8",
+    "private_geometry_included": false,
+    "data": "native field sections plus checkpoint metrics",
+    "no_synthetic_flow_added": true
+  },
+  "raw_fields_or_private_geometry_included": false
+}

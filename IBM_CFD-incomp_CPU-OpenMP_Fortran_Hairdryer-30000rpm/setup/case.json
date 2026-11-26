@@ -1,0 +1,42 @@
+{
+  "target_rpm": 30000,
+  "initial_rpm": 10000,
+  "grid_cells": 958464,
+  "grid_dimensions": [
+    104,
+    96,
+    96
+  ],
+  "dt_cap_s": 5e-05,
+  "CFL_target": 0.5,
+  "RESID1": 1e-07,
+  "OMP_threads": 8,
+  "SGS": "constant Vreman",
+  "CSGS": 0.035,
+  "kinematic_viscosity_m2_s": 1.5e-05,
+  "nominal_tip_gap_um": 69.73426979630126,
+  "minimum_grid_um": 363.0633099230416,
+  "required_private_geometry_sha256": {
+    "fixed": "4d2593ba42abf2d6001e99bd86685262fadcccddbd66fcff05be70eda94438a7",
+    "rotor": "afe0dd6b0a5a50c073604901da768cf68f3c9dbf951ba1d70e49fe57c9aa1e69"
+  },
+  "restart_sha256": "a3a569388c5f27f3996ea940c8459f7382cbdaa69153a86c133642f261f4b4fc",
+  "restart_time_s": 0.512415526661273,
+  "restart_step": 25775,
+  "qualification": "Coarse numerical feasibility trial. Unresolved tip gap; no quantitative wall/force/LES validation.",
+  "files_excluded": [
+    "CAD/STL",
+    "sampled geometry arrays",
+    "native raw fields/checkpoints",
+    "executables",
+    "internal-report videos"
+  ],
+  "numerical_changes": [
+    "Volume-weighted skew transport",
+    "Conditional bounded wall/fluid ghost reconstruction in explicit rotor/downstream scope",
+    "Shared-face wall-local dissipative transport, coefficient1",
+    "Two phase-continuous motion ramps"
+  ],
+  "global_ghost_fix_qualified": false,
+  "90000rpm_result_included": false
+}

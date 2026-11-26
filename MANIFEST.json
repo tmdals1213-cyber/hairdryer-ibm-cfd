@@ -1,5 +1,5 @@
 {
-  "scope": "Completed500rpm public source, setup, prompts and approved media only",
+  "scope": "500rpm completed demonstration plus separate30000rpm numerical feasibility source/setup/geometry-free summary",
   "files": [
     {
       "path": ".gitattributes",
@@ -13,13 +13,238 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 1025,
-      "sha256": "8f0cf2c6dd2990529efa827ec30ac2c5461c14085f791a602d9930c980ba2d44"
+      "bytes": 1377,
+      "sha256": "36d54769015c01d2fb2741aa28712d10ac3701bb25c16c047c27375db2497fc7"
     },
     {
-      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-500rpm/README.md",
-      "bytes": 3439,
-      "sha256": "8112530ea410cdad22e9b80a970c8b1700d0bb660626dfc5b25217fbdc88879a"
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/docs/AGENT_PROMPT_KO.txt",
+      "bytes": 1558,
+      "sha256": "b4f968603a1b8465cea1b4e7deff8936a707c22f3516bc3f0d3c9e4dd41b66d7"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/docs/CHANGES.md",
+      "bytes": 1333,
+      "sha256": "5ea3054e81bc57c952ad0e383da474d8779acb7f84092d7681fc34355db4b200"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/media/10000_vs_30000rpm.mp4",
+      "bytes": 396756,
+      "sha256": "8beaa98ea685f01ac4de63589761397d894a9961dd6d9adef63bfa043d4d8cc8"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/media/analysis_poster.png",
+      "bytes": 106375,
+      "sha256": "2d7797dcf53805d94bbe48694c7eecb9c3c44c68daac0fb0deff13cf03cd5351"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/media/provenance.json",
+      "bytes": 415,
+      "sha256": "8084797efecc0552fcbff833fc91f5bbce3015c54322672535b863163a5506e0"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/README.md",
+      "bytes": 2581,
+      "sha256": "5712d9f7a5c6fcc43000ebebd1f920904e7f37a2945471bcc9e141f86515227a"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/results/checks.json",
+      "bytes": 1148,
+      "sha256": "9995d0f753cbf184b9a44d437aa481e14786fd6049238f80ea349d0ae2b359a9"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/results/source_provenance.json",
+      "bytes": 1828,
+      "sha256": "d60563beade807c73b50976e20161c46792f671c1b5dc1da6708e6363e78d8e7"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/results/summary.json",
+      "bytes": 4598,
+      "sha256": "efd15c4c15f9eceefd9cd28f8232a2f882b2cd9a0db2e17971b4a1fdadec1709"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/case.json",
+      "bytes": 1355,
+      "sha256": "62e43627ac1d6deb326b8abfce3429c45f94c4d4fb44cbe7268eb2b95db1591f"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/geometry.in",
+      "bytes": 34,
+      "sha256": "9bda955d83eaa611bc67dea43cb056d32cb846638243450010a9f630fb81b2e8"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/ghost_stencil.in",
+      "bytes": 87,
+      "sha256": "ab28e01387d16d6d54ae30ee5d7541040ad924d28631b0c937e4fc1cb7293168"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/grid.dat",
+      "bytes": 7697,
+      "sha256": "4c0b21acaa3930199c8eab30c82bb4b5be98525523646ac37844cc7bfe4eb9ab"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/lica.in",
+      "bytes": 368,
+      "sha256": "b82504fee63b3f50507e5d58627afea5a644abe9b87ff058aa4f1a71dd0a14a3"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/motion_profile.json",
+      "bytes": 266,
+      "sha256": "a13d8c886b7d16b9ba5d722d6775a4744c88a9a5e44a0e10438c253202df4f4c"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/motion_transition.in",
+      "bytes": 58,
+      "sha256": "23bd112a9624f8787edb4b445ce560384e8f12893b64e4e8bc31fb117c7f1813"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/motion_transition_next.in",
+      "bytes": 75,
+      "sha256": "5c5858ac75a105a0dcb408143da6198c0437c524cbd3be0c418eb32b851f096c"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/previous_motion_profile.json",
+      "bytes": 288,
+      "sha256": "97e6e99f28dfaf5c111258ca31c6a27377a1378e57d1a0b3fdb45d627d8597d3"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/rotation_scale.in",
+      "bytes": 5,
+      "sha256": "18518d387adb85517a211591da633ed858e6ee9437667399f35107bbd9262b39"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/rotor.in",
+      "bytes": 48,
+      "sha256": "eea6e591146f54791f09cd9b32da2f119dc01297ed8dde5db25b9403ff0a931e"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/tip_seal.in",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/setup/transport_stencil.in",
+      "bytes": 41,
+      "sha256": "84b005df051d704bcbd514e94b86a86f911b51be48a6464e9d2334ff2be43d67"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/ambient_boundaries.f90",
+      "bytes": 3186,
+      "sha256": "f53c6f5fff082137a3f44dacd56bb8dc0b29d6b2f8b58e1b0acd6a46df810506"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/lica.f90",
+      "bytes": 127592,
+      "sha256": "9deee32e4ca700620f5d55b0461a3f0b776003709ea3e9c96527b7abffbd324e"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/lica_movingIBM.f90",
+      "bytes": 33778,
+      "sha256": "7ff961f87a1cd26ccbbc4e0dbb1047bdeba067eeb495130591f09cb6a1726f43"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/lica_sgs.f90",
+      "bytes": 54492,
+      "sha256": "b0c7cde1e917c381e71277d3f0b19459fa1b77315dea745afebda91f2d0308fd"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/lica_sphere.f90",
+      "bytes": 7839,
+      "sha256": "82e1fa6adb5a0fcc7b53ad83a6a715367bef2ca0c8ecd8528123f18eda4eb574"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_common.f90",
+      "bytes": 10141,
+      "sha256": "dbf009afe59879d7cd6cdf6c213e176470d92f6927cdac985fef55df514fbdea"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_flowarray.f90",
+      "bytes": 3868,
+      "sha256": "774367fd70ee9aaf8319fa5c9f0e10269b188ba41bcddc48e355ceb56583a5e2"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_ibm_coupled_targets.f90",
+      "bytes": 8527,
+      "sha256": "85db04bfeb5e4e93ca44fe6e8ebc3f46bd4c6f87f3ebce1cca9a8d98977deb42"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_ibm_pressure_neumann.f90",
+      "bytes": 14322,
+      "sha256": "4d3cd7be512409edf8e2c0c3dfb0100f4e29d0f71ad271aeec82fab0b9c9331f"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_ibm_surface_velocity.f90",
+      "bytes": 17686,
+      "sha256": "a4d3eb9c84eefc5ba8b33e0110170ae739d9dd4266fdf64faa34481476063b72"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_movingIBM.f90",
+      "bytes": 608,
+      "sha256": "f22a74bee86dc4939b21e542fae31f20f3d8b146acce8a4c358ad0a9d978763b"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_poiss_mgbicg.f90",
+      "bytes": 1443,
+      "sha256": "40b1dc96861676541259db01882ea5a9332fe9fbdf3ac91ffad426eec8491476"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_rotor_motion.f90",
+      "bytes": 8286,
+      "sha256": "55a4fb4ddabf98a5ea0886011d950afd9eae008eaf17b9cdd936f740ab15efa7"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_stl_sdf.f90",
+      "bytes": 2236,
+      "sha256": "1e5b7e5e715c5c891ce6257eb684e5f512bcbc7f810b6a5691514e934fe474b1"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/mod_transport_energy.f90",
+      "bytes": 2627,
+      "sha256": "80d06f2feeb85fa2d8ce09fdf62a5ced8b443d5fcb923dcf614fe762972617c6"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/src/poiss_mgbicgstab.f90",
+      "bytes": 30109,
+      "sha256": "e8ab4533f7fa76101d09d4f83e3fe3e68aa0642e9c3da03661535518f56e0972"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/tests/motion_probe.f90",
+      "bytes": 616,
+      "sha256": "d09236dbf4e0fe61386e4bf0bf3b47c53a166fcb6a7a93d2d19e9a7e5ae7db65"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/tests/synthetic_dependencies.f90",
+      "bytes": 1241,
+      "sha256": "4c614ce8a91f0ee2d9835d909fa7e09e7db019ee4c7d9e3e6557fd1b249dbceb"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/tests/test_actual_velocity_module.f90",
+      "bytes": 6219,
+      "sha256": "90b932a9501e39239f780a5a59c1267d217580681b977cb63248788f90bca3b5"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/tools/build_solver.py",
+      "bytes": 2175,
+      "sha256": "929de717f89f9d114b37055ada0ea94ea37d77b7b5a500b7e606d2e826a635fc"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/tools/kernel_build_support.py",
+      "bytes": 1107,
+      "sha256": "b2aeb35abd2a020a70f8040f2ee55aa40b731098b50d116b62bc2c2734c7c5e9"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/tools/prepare_case.py",
+      "bytes": 4156,
+      "sha256": "7e45d9a3e5a83145f6f1f548334d1fa8dc3cfdfdcd2ebf87c07f4ca068a599d8"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/tools/run_kernel_checks.py",
+      "bytes": 2670,
+      "sha256": "2e7043eead0cf4e1ecd759089d34b3318fe4c2867fe9e6a33dfd389ecc6f456e"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/tools/test_motion.py",
+      "bytes": 3390,
+      "sha256": "fc669adbfbddaf92da000947634a233040b52bb7727bee894a123775a1838100"
     },
     {
       "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-500rpm/docs/AGENT_PROMPT_KO.txt",
@@ -75,6 +300,11 @@
       "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-500rpm/post/requirements.txt",
       "bytes": 15,
       "sha256": "105a25c9a24a53a42b52ccc93f930e1ea4a88b42372d440ae7c1b82c3a8b2c64"
+    },
+    {
+      "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-500rpm/README.md",
+      "bytes": 3439,
+      "sha256": "8112530ea410cdad22e9b80a970c8b1700d0bb660626dfc5b25217fbdc88879a"
     },
     {
       "path": "IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-500rpm/results/completed_500rpm.json",
@@ -248,8 +478,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2538,
-      "sha256": "1935c62644c51583ad76ff849b0e4c786465b8dac75d7f4010c5b000e0034820"
+      "bytes": 3270,
+      "sha256": "2a79b0dcdf3067ddee06dd102e2d62b7c73fd4d693c920c921e607da067cabbe"
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "kind": "geometry-free native-result comparison",
+  "actual_product_geometry_shown": false,
+  "raw_field_data_included": false,
+  "sha256": "8beaa98ea685f01ac4de63589761397d894a9961dd6d9adef63bfa043d4d8cc8",
+  "source_scope": "30,000rpm coarse LES–IBM numerical feasibility",
+  "averaging_revolutions": 5,
+  "pressure_units": "p/rho [m2/s2], no density assumption",
+  "not_blade_force_or_shaft_power": true
+}

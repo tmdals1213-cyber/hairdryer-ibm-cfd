@@ -1,0 +1,24 @@
+{
+  "source_sha256": {
+    "ambient_boundaries.f90": "f53c6f5fff082137a3f44dacd56bb8dc0b29d6b2f8b58e1b0acd6a46df810506",
+    "lica.f90": "9deee32e4ca700620f5d55b0461a3f0b776003709ea3e9c96527b7abffbd324e",
+    "lica_movingIBM.f90": "7ff961f87a1cd26ccbbc4e0dbb1047bdeba067eeb495130591f09cb6a1726f43",
+    "lica_sgs.f90": "b0c7cde1e917c381e71277d3f0b19459fa1b77315dea745afebda91f2d0308fd",
+    "lica_sphere.f90": "82e1fa6adb5a0fcc7b53ad83a6a715367bef2ca0c8ecd8528123f18eda4eb574",
+    "mod_common.f90": "dbf009afe59879d7cd6cdf6c213e176470d92f6927cdac985fef55df514fbdea",
+    "mod_flowarray.f90": "774367fd70ee9aaf8319fa5c9f0e10269b188ba41bcddc48e355ceb56583a5e2",
+    "mod_ibm_coupled_targets.f90": "85db04bfeb5e4e93ca44fe6e8ebc3f46bd4c6f87f3ebce1cca9a8d98977deb42",
+    "mod_ibm_pressure_neumann.f90": "4d3cd7be512409edf8e2c0c3dfb0100f4e29d0f71ad271aeec82fab0b9c9331f",
+    "mod_ibm_surface_velocity.f90": "a4d3eb9c84eefc5ba8b33e0110170ae739d9dd4266fdf64faa34481476063b72",
+    "mod_movingIBM.f90": "f22a74bee86dc4939b21e542fae31f20f3d8b146acce8a4c358ad0a9d978763b",
+    "mod_poiss_mgbicg.f90": "40b1dc96861676541259db01882ea5a9332fe9fbdf3ac91ffad426eec8491476",
+    "mod_rotor_motion.f90": "55a4fb4ddabf98a5ea0886011d950afd9eae008eaf17b9cdd936f740ab15efa7",
+    "mod_stl_sdf.f90": "1e5b7e5e715c5c891ce6257eb684e5f512bcbc7f810b6a5691514e934fe474b1",
+    "mod_transport_energy.f90": "80d06f2feeb85fa2d8ce09fdf62a5ced8b443d5fcb923dcf614fe762972617c6",
+    "poiss_mgbicgstab.f90": "e8ab4533f7fa76101d09d4f83e3fe3e68aa0642e9c3da03661535518f56e0972"
+  },
+  "production_binary_sha256": "d736fc2b05b6ac6cc3faa4676aa3a92c3fbe2e81afd71ade185d2ade54078c9a",
+  "source_files": 16,
+  "snapshot": "30,000 rpm source, unchanged",
+  "scope": "Coarse numerical feasibility trial. Unresolved tip gap; no quantitative wall/force/LES validation."
+}
