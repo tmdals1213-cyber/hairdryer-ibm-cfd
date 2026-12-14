@@ -1,0 +1,54 @@
+{
+  "full_build": {
+    "all_sources_compiled": true,
+    "source_files": 16,
+    "flags": [
+      "-std=legacy",
+      "-fopenmp",
+      "-fdefault-integer-8",
+      "-fdefault-real-8",
+      "-fdefault-double-8",
+      "-ffree-line-length-none",
+      "-O2",
+      "-fmax-stack-var-size=1048576"
+    ],
+    "rebuilt_binary_sha256": "a48fab6f3a3d99a3ada8d4c309a9879cec858161c5d04ac02679e0c044d61df8",
+    "note": "Fresh build verifies compilability. Executable bytes can differ by build environment; exact production source hashes are recorded separately."
+  },
+  "motion": {
+    "status": "PASS",
+    "samples": 2019,
+    "phase_error_rad": 1.8189894035458565e-12,
+    "omega_error_rad_s": 7.275957614183426e-12,
+    "wall_error_m_s": 6.394884621840902e-14,
+    "fixed_wall_zero": true,
+    "invalid_input_checks": 10,
+    "CFD_launched": false,
+    "private_geometry_used": false
+  },
+  "IBM_kernel": {
+    "status": "PASS",
+    "production_module_sha256": "a4d3eb9c84eefc5ba8b33e0110170ae739d9dd4266fdf64faa34481476063b72",
+    "real_production_module_compiled_unchanged": true,
+    "synthetic_geometry_only": true,
+    "CFD_solver_launched": false,
+    "checks": [
+      {
+        "mode": "positive_and_rejection_checks",
+        "exit_code": 0,
+        "passed": true
+      },
+      {
+        "mode": "failstop",
+        "exit_code": 1,
+        "passed": true
+      }
+    ]
+  },
+  "private_replay_preparation": {
+    "status": "PREPARED_NOT_LAUNCHED",
+    "steps": 30,
+    "hashes_and_header_verified": true
+  },
+  "CFD_launched": false
+}

@@ -1,0 +1,9 @@
+{
+  "start_s": 0.7027467197638669,
+  "initial_angle_rad": -661.322230966857,
+  "initial_signed_rpm": -30000,
+  "target_signed_rpm": -90000,
+  "duration_s": 0.15,
+  "ramp_end_s": 0.852746719763867,
+  "direction": "NegativeX angular velocity; induced flow towards+X"
+}

@@ -1,16 +1,23 @@
 # Hairdryer flow with Cartesian IBM
 
-Versioned **500 rpm demonstration** and **30,000 rpm numerical trial** using LICA's moving immersed boundary method and CPU/OpenMP Fortran solver. This is a compact source-and-setup handoff for people and coding agents.
+Versioned **500 rpm demonstration** and **30,000 / 90,000 rpm numerical trials** using LICA's moving immersed boundary method and CPU/OpenMP Fortran solver. This is a compact source-and-setup handoff for people and coding agents.
 
 [![Flow preview](IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-500rpm/media/poster.png)](IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-500rpm/media/hairdryer_500rpm_landscape_red_blade.mp4)
 
+
+## 90,000 rpm update
+
+- [Code, setup and transfer instructions](IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-90000rpm/README.md).
+- [30k → 90k comparison video](IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-90000rpm/media/30000_vs_90000rpm.mp4) and [aggregate results](IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-90000rpm/results/summary.json).
+- Held 25.24 revolutions; outlet mean **2.103 m/s**, **76.90 L/min**. Unresolved tip gap and wall errors remain; this is numerical feasibility, not quantitative LES validation.
+- Exact 16-source snapshot; the only change from the 30k source is optional third-ramp support. Earlier version folders remain unchanged.
 
 ## 30,000 rpm update
 
 - [Code, setup and porting instructions](IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/README.md): separate 16-source snapshot; unchanged 500 rpm archive.
 - [Geometry-free comparison video](IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/media/10000_vs_30000rpm.mp4) and [result summary](IBM_CFD-incomp_CPU-OpenMP_Fortran_Hairdryer-30000rpm/results/summary.json).
 - Last 5-revolution outlet mean: **0.694m/s**, **25.38L/min**. Coarse moving-IBM feasibility only; the original tip gap remains unresolved.
-- Conditional ghost reconstruction and wall-local numerical dissipation are documented. The 90,000 rpm is a separate subsequent trial, not a completed result in this update.
+- Conditional ghost reconstruction and wall-local numerical dissipation are documented. The later 90,000 rpm result is documented in its own version below.
 
 | 500 rpm archive | Contents |
 |---|---|

@@ -1,0 +1,14 @@
+{
+  "status": "PASSED_FULL_DECODE",
+  "frames": 481,
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "duration_s": 16.033333333333335,
+  "sha256": "d34ad20c9f1eb0d4ac6ff9d9de529823a6905e1d48fe8cdb07ec9234deb6aba6",
+  "private_geometry_included": false,
+  "data": "native field sections plus checkpoint metrics",
+  "no_synthetic_flow_added": true
+}
